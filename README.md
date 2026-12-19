@@ -1,4 +1,4 @@
-# The Last of Us Remastered — Zoro Android
+# The Last of Us Remastered — Zoro Fork
 
 An Android adaptation of the PS4 **The Last of Us Remastered**, based on
 [ravencaio's PC port](https://github.com/ravencaio/tlou-remastered-pc).
